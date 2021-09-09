@@ -7,6 +7,7 @@
 * [CAILA](CAILA)
 * [Каналы](Channels)
 * [Тестирование](Testing)
+* [Инструменты Intellij IDEA](IDEA)
 #### Development Deep
 * Точки расширения фреймворка
 * Кастомизация DSL
@@ -14,3 +15,7 @@
 #### Release
 * Логирование и мониторинг ошибок
 * JAICF Community Process
+#### FAQ
+* NLU FAQ
+* Channels FAQ
+* Persistance FAQ
