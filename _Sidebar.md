@@ -7,7 +7,7 @@
 * [CAILA](CAILA)
 * [Каналы](Channels)
 * [Тестирование](Testing)
-* Инструменты Intellij IDEA
+* [Инструменты Intellij IDEA](IDEA)
 #### Development Deep
 * Точки расширения фреймворка
 * Кастомизация DSL
