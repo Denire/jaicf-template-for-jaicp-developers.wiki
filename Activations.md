@@ -15,7 +15,7 @@ state("Start") {
             intent("Name")
         }
         action {
-						val name = activator.caila?.slots?.get("name")
+            val name = activator.caila?.slots?.get("name")
             reactions.say("Your name is $name")
         }
     }
