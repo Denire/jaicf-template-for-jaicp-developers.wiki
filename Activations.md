@@ -70,15 +70,15 @@ class MyTest : ScenarioTest(NameScenario) {
 
 ```
 state: Start
-	a: Hello! What is your name?
+  a: Hello! What is your name?
 
-	state: GetName
-		q: * $Name *
-		a: Your name is {{ $parseTree._Name }}
+  state: GetName
+    q: * $Name *
+    a: Your name is {{ $parseTree._Name }}
 
-	state: CatchAll
-		q: *
-		a: Sorry, can you please say your name?
+  state: CatchAll
+    q: *
+    a: Sorry, can you please say your name?
 ```
 
 ## Другие правила активации
