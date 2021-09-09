@@ -4,4 +4,5 @@
 #### [Хуки и Обработчики ошибок](Hooks-And-Handlers)
 #### [Активация стейтов](Activations)
 #### [CAILA](CAILA)
+#### [Каналы](Channels)
 #### [Тестирование](Testing)
