@@ -35,7 +35,7 @@ JAICF:
 
 Здесь, наверное, встает вопрос - а в чем же преимущество JAICF относительно JAICP, где все в одном месте? Сравнительная таблица ниже именно об этом.
 
-[JAICP vs JAICF](https://www.notion.so/aef1a05d54c540f5adea60cc149266fc)
+![JAICP vs JAICF](https://github.com/Denire/jaicf-template-for-jaicp-developers/raw/master/static/JAICF%20Comparison.png)
 
 # 1.2 Синтаксис
 
