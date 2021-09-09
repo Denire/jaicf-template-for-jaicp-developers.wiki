@@ -77,7 +77,7 @@ val mainScenario = Scenario {
 
 Основные элементы JAICP DSL и их аналоги в JAICF описаны в табличке ниже.
 
-![JAICP DSL - JAICF (3).png](%D0%A4%D1%80%D0%B5%D0%B8%CC%86%D0%BC%D0%B2%D0%BE%D1%80%D0%BA,%20%D1%81%D0%B8%D0%BD%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%81%20%D0%B8%20%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20320aaec4cba84a94a62cc4ea1c4a0b48/JAICP_DSL_-_JAICF_(3).png)
+![JAICP DSL - JAICF (3).png](https://github.com/Denire/jaicf-template-for-jaicp-developers/raw/master/static/JAICF_JAICP_Beauty_Comparison.png)
 
 Таким образом мы пишем сценарии. Но сценарий - это не бот. Если в JAICP процесс формирования бота происходит незаметно для пользователя, то в JAICF это делается руками. 
 
