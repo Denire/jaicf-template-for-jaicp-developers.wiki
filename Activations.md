@@ -68,7 +68,7 @@ class MyTest : ScenarioTest(NameScenario) {
 
 Сценарий на JAICP будет выглядеть похожим образом. У нас будут стейты, но не будет выделенного блока активации. Логику активации стейта мы помещаем в теги `q`.
 
-```yaml
+```
 state: Start
 	a: Hello! What is your name?
 
