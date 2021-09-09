@@ -2,13 +2,15 @@
 #### Introduction
 * [Вступление и сравнение с JAICP DSL](Introduction)
 * [Хуки и Обработчики ошибок](Hooks-And-Handlers)
-#### Development
+#### Development Basics
 * [Активация стейтов](Activations)
 * [CAILA](CAILA)
 * [Каналы](Channels)
 * [Тестирование](Testing)
-#### Releases & Support
+#### Development Deep
+* Точки расширения фреймворка
 * Кастомизация DSL
-* Логирование и мониторинг ошибок
 * Сценарные сервисы JAICP
+#### Release
+* Логирование и мониторинг ошибок
 * JAICF Community Process
