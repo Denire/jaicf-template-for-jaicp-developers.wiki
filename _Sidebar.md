@@ -1,4 +1,3 @@
-#### [Home](Denire/jaicf-template-for-jaicp-developers/wiki)
 #### [Главная документация JAICF](https://github.com/just-ai/jaicf-kotlin/wiki)
 #### [Вступление и сравнение с JAICP DSL](Introduction)
 #### [Хуки и Обработчики ошибок](Hooks-And-Handlers)
