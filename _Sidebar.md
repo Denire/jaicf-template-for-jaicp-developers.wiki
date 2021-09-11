@@ -5,7 +5,7 @@
 #### Development Basics - NLU
 * [Активация стейтов](Activations)
 * [CAILA](CAILA)
-* [Практическое задание](NLU Practice)
+* [Практическое задание](NLU-Practice)
 #### Development Basics
 * [Каналы](Channels)
 * [Тестирование](Testing)
