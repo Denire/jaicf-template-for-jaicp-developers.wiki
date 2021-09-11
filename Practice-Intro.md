@@ -6,11 +6,11 @@
 4. Запустите файл Console.kt (src → main → kotlin → connections), нажав на зеленый треугольник с левой стороны кода.
 5. В терминале внизу IDE попробуйте ввести что-нибудь и нажмите Enter
 
-![Как тестировать в консоли 1](/home/dasha/work/jaicf-template-for-jaicp-developers.wiki/pics/pr_1_0.png)
+![Как тестировать в консоли 1](pics/pr_1_0.png)
 
 Бот должен что-нибудь ответить!
 
-![Как тестировать в консоли 2](/home/dasha/work/jaicf-template-for-jaicp-developers.wiki/pics/pr_1_1.png)
+![Как тестировать в консоли 2](pics/pr_1_1.png)
 
 
 Ура! Вы запустили своего первого бота на JAICF! Давайте теперь посмотрим, что он умеет (и не умеет тоже)

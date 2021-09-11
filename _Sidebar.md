@@ -2,6 +2,7 @@
 #### Introduction
 * [Вступление и сравнение с JAICP DSL](Introduction)
 * [Хуки и Обработчики ошибок](Hooks-And-Handlers)
+* [Первое практическое задание](Practice-Intro.md)
 #### Development Basics - NLU
 * [Активация стейтов](Activations)
 * [CAILA](CAILA)
