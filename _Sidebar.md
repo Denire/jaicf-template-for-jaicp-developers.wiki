@@ -2,9 +2,11 @@
 #### Introduction
 * [Вступление и сравнение с JAICP DSL](Introduction)
 * [Хуки и Обработчики ошибок](Hooks-And-Handlers)
-#### Development Basics
+#### Development Basics - NLU
 * [Активация стейтов](Activations)
 * [CAILA](CAILA)
+* [Практическое задание]
+#### Development Basics
 * [Каналы](Channels)
 * [Тестирование](Testing)
 * [Инструменты Intellij IDEA](IDEA)
