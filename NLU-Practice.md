@@ -32,6 +32,7 @@ class CailaAPIClient(
         httpClient.get("$baseUrl/$accessToken/nlu/conform") {
             parameter("text", text)
             parameter("number", number)
+            header("accept", "text/plain")
         }
     }
 }
