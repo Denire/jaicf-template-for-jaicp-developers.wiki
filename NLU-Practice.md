@@ -28,7 +28,7 @@ class CailaAPIClient(
     val baseUrl: String = "https://app.jaicp.com/cailapub/api/caila/p",
 ) : WithLogger {
 
-    fun conform(text: String, number: String): String = runBlocking {
+    fun conform(text: String, number: Int): String = runBlocking {
         httpClient.get("$baseUrl/$accessToken/nlu/conform") {
             parameter("text", text)
             parameter("number", number)
